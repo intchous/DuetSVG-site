@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs/>
+  <path fill-rule="evenodd" fill="#00efd1" d="M630,432 L170,432 L170,112 L630,112 L630,432"/>
+  <path fill-rule="evenodd" fill="#00acea" d="M537,213 L537,432 L263,432 L263,213 L328,148 L376,196 C389,210 411,210 424,196 L472,148 Z"/>
+  <path fill-rule="evenodd" fill="#00acea" d="M754,566 L46,566 L46,432 L754,432 L754,566"/>
+  <path fill-rule="evenodd" fill="#00efd1" d="M300,566 L500,566 L500,637 L300,637 Z"/>
+  <path fill-rule="evenodd" fill="#00efd1" d="M252,637 L548,637 L548,714 L252,714 Z"/>
+  <path fill-rule="evenodd" fill="#00efd1" d="M252,714 L548,714 L548,800 L252,800 Z"/>
+  <path fill-rule="evenodd" fill="#00efd1" d="M354,0 L446,0 L446,112 L354,112 Z"/>
+</svg>

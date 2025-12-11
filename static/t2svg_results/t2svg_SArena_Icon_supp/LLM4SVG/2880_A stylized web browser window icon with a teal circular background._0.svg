@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs/>
+  <path fill-rule="evenodd" fill="#00998a" d="M800,400 C800,543 724,675 600,746 C476,818 324,818 200,746 C76,675 0,543 0,400 C0,257 76,125 200,54 C324,-18 476,-18 600,54 C724,125 800,257 800,400 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M632,251 L168,251 L168,574 L283,574 L283,547 L195,547 L195,278 L605,278 L605,547 L517,547 L517,574 L632,574 L632,251 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M223,226 C210,226 200,236 200,249 C200,262 210,273 223,273 C236,273 247,262 247,249 C247,236 236,226 223,226 M223,246 C224,246 225,248 225,249 C225,251 224,252 223,252 C221,252 220,251 220,249 C220,248 221,246 223,246"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M283,226 C270,226 259,236 259,249 C259,262 270,273 283,273 C296,273 306,262 306,249 C306,236 296,226 283,226 M283,246 C284,246 285,248 285,249 C285,251 284,252 283,252 C281,252 280,251 280,249 C280,248 281,246 283,246"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M342,226 C329,226 319,236 319,249 C319,262 329,273 342,273 C355,273 366,262 366,249 C366,236 355,226 342,226 M342,246 C344,246 345,248 345,249 C345,251 344,252 342,252 C341,252 340,251 340,249 C340,248 341,246 342,246"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M168,215 L632,215 L632,197 L168,197 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M321,372 L479,372 L479,400 L321,400 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M210,372 L295,372 L295,400 L210,400 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M505,372 L590,372 L590,400 L505,400 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M210,460 L374,460 L374,488 L210,488 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M426,460 L590,460 L590,488 L426,488 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M321,547 L479,547 L479,574 L321,574 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M321,596 L479,596 L479,624 L321,624 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M210,460 L295,460 L295,488 L210,488 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M505,460 L590,460 L590,488 L505,488 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M321,460 L406,460 L406,488 L321,488 Z"/>
+</svg>

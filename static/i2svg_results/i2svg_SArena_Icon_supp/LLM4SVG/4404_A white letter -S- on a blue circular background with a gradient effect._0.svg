@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs>
+    <linearGradient id="linear0" x1="117.5" y1="236.2" x2="356.5" y2="236.2" gradientTransform="matrix(1.7 0 0 1.7 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4774aa" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#3e68a8" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#3a64a7" stop-opacity="1"/>
+      <stop offset="0.9" stop-color="#305ba2" stop-opacity="1"/>
+      <stop offset="1" stop-color="#224a9a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1b4298" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear1" x1="126.8" y1="119.1" x2="295.3" y2="119.1" gradientTransform="matrix(1.7 0 0 1.7 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4d99c6" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#305ba2" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#284a9b" stop-opacity="1"/>
+      <stop offset="0.9" stop-color="#203693" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1b3090" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" fill="#2e84cc" d="M638,0 L162,0 C72,65 10,161 0,276 L0,638 C0,728 65,780 162,800 L638,800 C728,735 790,639 800,524 L800,162 C800,72 735,20 638,0"/>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M417,382 C326,372 281,346 279,292 C279,290 279,287 279,285 C279,233 332,186 414,186 C475,186 520,212 533,235 L533,308 L579,308 L579,226 C579,223 578,220 577,217 C553,169 487,139 414,139 C282,139 233,217 233,285 C233,289 233,294 233,298 C237,374 296,415 387,428 C477,438 524,452 526,513 C526,514 526,516 526,517 C526,572 466,604 405,604 C344,604 284,578 258,553 L258,486 L211,486 L211,640 L258,640 L258,606 C297,633 352,651 417,651 C541,651 598,584 598,517 C598,513 598,508 598,504 C593,430 538,401 417,382 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear1)" d="M387,428 C296,415 237,374 233,298 C233,294 233,289 233,285 C233,217 282,139 414,139 C487,139 553,169 577,217 C578,220 579,223 579,226 L579,308 L533,308 L533,235 C520,212 475,186 414,186 C332,186 279,233 279,285 C279,287 279,290 279,292 C281,346 326,372 417,382 C538,401 593,430 598,504 C598,508 598,513 598,517 C598,584 541,651 417,651 C352,651 297,633 258,606 L258,640 L211,640 L211,486 L258,486 L258,553 C284,578 344,604 405,604 C466,604 526,572 526,517 C526,516 526,514 526,513 C524,452 477,438 387,428 Z"/>
+</svg>

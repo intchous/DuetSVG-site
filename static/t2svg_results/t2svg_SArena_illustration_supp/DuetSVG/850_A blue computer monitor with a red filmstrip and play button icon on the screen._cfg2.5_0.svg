@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs/>
+  <path fill-rule="evenodd" fill="#195c91" d="M761,28 L39,28 C17,28 0,45 0,67 L0,479 L800,479 L800,67 C800,45 783,28 761,28"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M761,59 L39,59 C34,59 31,62 31,67 L31,451 L769,451 L769,67 C769,62 766,59 761,59"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M761,582 L761,582 L761,582 C751,582 743,574 743,564 C743,554 751,546 761,546 L761,546 C771,546 779,554 779,564 C779,574 771,582 761,582"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M698,546 L698,546 C688,546 680,538 680,528 C680,518 688,510 698,510 L698,510 C708,510 716,518 716,528 C716,538 708,546 698,546"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M724,528 C724,542 712,553 698,553 C684,553 673,542 673,528 C673,514 684,502 698,502 C712,502 724,514 724,528 Z"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M761,546 L761,546 C751,546 743,538 743,528 C743,518 751,510 761,510 L761,510 C771,510 779,518 779,528 C779,538 771,546 761,546"/>
+  <path fill-rule="evenodd" fill="#195c91" d="M508,686 L292,686 L313,591 L487,591 Z"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M544,686 L256,686 C234,686 216,704 216,726 L216,739 C216,758 232,773 250,773 L550,773 C568,773 584,758 584,739 L584,726 C584,704 566,686 544,686"/>
+  <path fill-rule="evenodd" fill="#8ecaef" d="M0,556 C0,577 17,593 37,593 L763,593 C783,593 800,577 800,556 L800,479 L0,479 Z"/>
+  <path fill-rule="evenodd" fill="#fa4655" d="M601,100 L199,100 C192,100 185,106 185,114 L185,399 C185,407 192,413 199,413 L601,413 C608,413 615,407 615,399 L615,114 C615,106 608,100 601,100"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M547,382 L582,382 L582,392 L547,392 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M547,331 L582,331 L582,355 L547,355 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M547,280 L582,280 L582,305 L547,305 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M547,229 L582,229 L582,254 L547,254 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M547,178 L582,178 L582,203 L547,203 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M547,127 L582,127 L582,152 L547,152 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M218,382 L253,382 L253,392 L218,392 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M218,331 L253,331 L253,355 L218,355 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M218,280 L253,280 L253,305 L218,305 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M218,229 L253,229 L253,254 L218,254 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M218,178 L253,178 L253,203 L218,203 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M218,127 L253,127 L253,152 L218,152 Z"/>
+  <path fill-rule="evenodd" fill="#f8f7fe" d="M518,127 L518,381 L282,381 L282,127 Z"/>
+  <path fill-rule="evenodd" fill="#fa4655" d="M465,240 L353,176 C349,174 344,174 340,176 C336,179 333,183 333,188 L333,318 C333,323 336,327 340,329 C342,330 344,331 346,331 C348,331 351,330 353,329 L465,262 C469,260 471,256 471,251 C471,246 469,242 465,240"/>
+</svg>

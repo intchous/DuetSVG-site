@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs>
+    <linearGradient id="linear0" x1="26.2" y1="18.2" x2="526.2" y2="-476.1" gradientTransform="matrix(1.8 0 0 -1.8 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff33b" stop-opacity="1"/>
+      <stop offset="0" stop-color="#fced37" stop-opacity="1"/>
+      <stop offset="0.1" stop-color="#fdd12d" stop-opacity="1"/>
+      <stop offset="0.2" stop-color="#fdc529" stop-opacity="1"/>
+      <stop offset="0.3" stop-color="#f39422" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#ed6d1e" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#e84c18" stop-opacity="1"/>
+      <stop offset="0.7" stop-color="#e42f15" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#e11812" stop-opacity="1"/>
+      <stop offset="0.9" stop-color="#e00c11" stop-opacity="1"/>
+      <stop offset="1" stop-color="#e00811" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M94,353 L94,72 C94,32 126,0 165,0 L635,0 C674,0 706,32 706,72 L706,353 C644,354 593,404 589,470 L517,470 C516,402 463,353 400,353 C350,353 306,387 289,436 L203,430 C188,385 146,353 94,353 Z M330,118 L330,306 C330,320 348,333 362,325 L505,233 C512,229 517,221 517,213 C517,205 512,198 505,193 L362,101 C348,93 330,106 330,120 Z M706,540 C745,540 776,572 776,611 L776,658 L612,658 L612,635 C612,586 648,542 706,540 Z M776,706 L776,776 C776,789 766,800 753,800 L24,800 C11,800 0,789 0,776 L0,706 Z M188,658 L188,635 C188,586 152,542 94,540 C55,540 24,572 24,611 L24,658 Z M165,470 C165,432 134,400 94,400 C55,400 24,432 24,470 C24,509 55,540 94,540 C134,540 165,509 165,470 M494,658 L494,635 C494,586 458,542 400,540 C360,540 329,572 329,611 L329,658 Z M400,400 C361,400 330,432 330,470 C330,509 361,540 400,540 C439,540 470,509 470,470 C470,432 439,400 400,400 M635,470 C635,509 666,540 706,540 C745,540 776,509 776,470 C776,432 745,400 706,400 C666,400 635,432 635,470 M376,262 L451,212 L376,162 Z"/>
+</svg>

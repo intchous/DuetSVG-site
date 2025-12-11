@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 800 800">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #1f2a2d;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <g>
+    <g id="Layer_1">
+      <path class="cls-2" d="M563,556v-163H237v163H37v244h313v-138h98v138h320v-244h-205ZM105,792h-31v-52h31v52ZM105,722h-31v-61h31v61ZM105,645h-31v-57h31v57ZM178,792h-31v-52h31v52ZM178,722h-31v-61h31v61ZM178,645h-31v-57h31v57ZM250,792h-30v-52h30v52ZM250,722h-30v-61h30v61ZM250,645h-30v-57h30v57ZM323,722h-31v-57h31v57ZM323,628h-31v-67h31v67ZM323,515h-31v-70h31v70ZM420,625h-37v-67h37v67ZM420,515h-37v-70h37v70ZM508,725h-33v-60h33v60ZM508,628h-33v-70h33v70ZM511,515h-34v-70h34v70ZM583,792h-31v-52h31v52ZM583,722h-31v-61h31v61ZM583,645h-31v-57h31v57ZM655,792h-32v-52h32v52ZM655,722h-32v-61h32v61ZM655,645h-32v-57h32v57ZM727,792h-31v-52h31v52ZM727,722h-31v-61h31v61ZM727,645h-31v-57h31v57Z"/>
+      <path class="cls-2" d="M526,0h-252l-56,126h364L526,0Z"/>
+      <path class="cls-2" d="M237,385h326v-251H237v251ZM494,145h44v48h-44v-48ZM494,202h44v49h-44v-49ZM494,260h44v48h-44v-48ZM494,317h44v49h-44v-49ZM455,145h24v48h-24v-48ZM455,202h24v49h-24v-49ZM455,260h24v48h-24v-48ZM455,317h24v49h-24v-49ZM375,145h26v48h-26v-48ZM375,202h26v49h-26v-49ZM375,260h26v48h-26v-48ZM375,317h26v49h-26v-49ZM322,145h44v48h-44v-48ZM322,202h44v49h-44v-49ZM322,260h44v48h-44v-48ZM322,317h44v49h-44v-49ZM262,145h49v48h-49v-48ZM262,202h49v49h-49v-49ZM262,260h49v48h-49v-48ZM262,317h49v49h-49v-49Z"/>
+      <rect class="cls-1" x="416" y="146" width="24" height="48"/>
+      <rect class="cls-1" x="416" y="203" width="24" height="49"/>
+      <rect class="cls-1" x="416" y="261" width="24" height="48"/>
+      <rect class="cls-1" x="416" y="318" width="24" height="49"/>
+    </g>
+  </g>
+</svg>

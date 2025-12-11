@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs>
+    <linearGradient id="linear0" x1="0" y1="-28" x2="56" y2="-28" gradientTransform="matrix(14.3 0 0 -14.3 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff81ff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#a93aff" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M527,767 L527,649 L683,649 L683,767 Z M527,616 L683,616 L683,566 L527,566 Z M527,534 L683,534 L683,484 L527,484 Z M527,451 L683,451 L683,401 L527,401 Z M527,369 L683,369 L683,319 L527,319 Z M527,287 L683,287 L683,237 L527,237 Z M527,205 L683,205 L683,155 L527,155 Z M527,123 L683,123 L683,72 L527,72 Z M715,767 L800,767 L800,33 L509,33 L509,767 Z M117,616 L273,616 L273,566 L117,566 Z M117,534 L273,534 L273,484 L117,484 Z M117,451 L273,451 L273,401 L117,401 Z M117,369 L273,369 L273,319 L117,319 Z M117,287 L273,287 L273,237 L117,237 Z M117,205 L273,205 L273,155 L117,155 Z M117,123 L273,123 L273,72 L117,72 Z M305,767 L305,33 L0,33 L0,767 L85,767 L85,51 L291,51 L291,767 Z"/>
+</svg>

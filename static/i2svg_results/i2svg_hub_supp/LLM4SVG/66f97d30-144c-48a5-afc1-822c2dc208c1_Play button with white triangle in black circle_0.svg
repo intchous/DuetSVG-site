@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs>
+    <linearGradient id="linear0" x1="15" y1="0" x2="15" y2="30" gradientTransform="matrix(26 0 0 26 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="radial0" cx="15" cy="16" r="18.7" gradientTransform="matrix(26 0 0 26 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="linear1" x1="15" y1="3" x2="15" y2="23" gradientTransform="matrix(26 0 0 26 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" fill="#1A1A1A" d="M715,315 C715,516 551,681 349,681 C147,681 8,516 8,315 C8,113 147,48 349,48 C551,48 715,113 715,315"/>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M715,315 C715,516 551,681 349,681 C147,681 8,516 8,315 C8,113 147,48 349,48 C551,48 715,113 715,315"/>
+  <path fill-rule="evenodd" fill="url(#radial0)" d="M715,315 C715,516 551,681 349,681 C147,681 8,516 8,315 C8,113 147,48 349,48 C551,48 715,113 715,315"/>
+  <path fill-rule="evenodd" fill="#000000" d="M400,800 C180,800 0,620 0,400 C0,180 180,0 400,0 C620,0 800,180 800,400 C800,620 620,800 400,800 M400,37 C200,37 37,200 37,400 C37,600 200,763 400,763 C600,763 763,600 763,400 C763,200 600,37 400,37"/>
+  <path fill-rule="evenodd" fill="url(#linear1)" d="M400,763 C200,763 37,600 37,400 C37,200 200,37 400,37 C600,37 763,200 763,400 C763,600 600,763 400,763 M400,63 C214,63 63,214 63,400 C63,586 214,737 400,737 C586,737 737,586 737,400 C737,214 586,63 400,63"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M647,320 C642,306 627,299 613,303 C599,308 591,323 595,337 C602,360 603,384 602,408 C591,522 490,605 375,599 C322,596 272,573 235,535 C198,497 176,447 172,394 C169,341 185,289 216,248 C247,206 294,178 345,168 C370,163 396,163 421,168 C446,172 470,181 492,194 C499,198 506,202 514,206 C528,212 543,206 549,192 C554,179 547,163 534,157 C532,156 530,155 528,154 C527,154 526,153 525,153 C524,152 523,151 521,150 C519,149 517,148 514,146 C514,146 513,146 512,145 C484,131 454,121 422,118 C394,114 366,114 338,120 C275,132 219,166 181,217 C142,268 122,332 126,398 C130,464 158,526 206,574 C253,621 316,649 381,655 C522,662 651,561 659,413 C661,381 657,349 647,320 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M372,522 C367,526 361,529 355,529 C348,529 342,526 337,522 C333,518 329,512 328,505 L327,505 L327,302 C327,289 336,278 348,275 C354,273 361,274 366,276 C372,278 377,283 380,288 L380,288 L499,378 C506,383 510,391 510,399 C510,408 506,416 499,421 L372,522 Z M384,442 L435,399 L384,358 L384,442 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M334,148 L379,148 L379,186 L334,186 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M444,148 L489,148 L489,186 L444,186 Z"/>
+  <path fill-rule="evenodd" fill="#008FFF" d="M608,256 C608,264 605,271 599,276 C594,282 586,285 579,285 C571,285 564,282 558,276 C553,271 550,264 550,256 C550,248 553,241 558,236 C564,230 571,227 579,227 C586,227 594,230 599,236 C605,241 608,248 608,256"/>
+  <path fill-rule="evenodd" fill="#F2F2F2" d="M379,186 L424,186 L424,224 L379,224 Z"/>
+  <path fill-rule="evenodd" fill="#F2F2F2" d="M489,186 L534,186 L534,224 L489,224 Z"/>
+</svg>

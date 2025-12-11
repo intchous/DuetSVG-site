@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M0,0 L800,0 L800,800 L0,800 L0,0 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M0,0 L800,0 L800,800 L0,800 L0,0 Z"/>
+  <path fill-rule="evenodd" fill="#e6e6e6" d="M529,100 L184,100 L184,700 L616,700 L616,208 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M529,100 L529,208 L616,208 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M529,100 L529,208 L616,208 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M529,100 L529,208 L616,208 Z"/>
+  <path fill-rule="evenodd" fill="#e6e6e6" d="M402,100 L529,100 L529,304 L402,304 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M460,140 L481,140 L481,264 L460,264 Z"/>
+  <path fill-rule="evenodd" fill="#cccccc" d="M529,100 L529,208 L616,208 Z"/>
+  <path fill-rule="evenodd" fill="#f71414" d="M275,467 L525,467 L525,700 L275,700 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M314,506 L486,506 L486,528 L314,528 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M314,554 L486,554 L486,575 L314,575 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M314,601 L486,601 L486,623 L314,623 Z"/>
+  <path fill-rule="evenodd" fill="#4d4d4d" d="M314,649 L486,649 L486,670 L314,670 Z"/>
+  <path fill-rule="evenodd" fill="#000000" d="M635,700 L635,204 C635,201 634,198 632,196 L538,90 C536,88 533,87 529,87 L184,87 C178,87 172,92 172,100 L172,700 C172,708 178,713 184,713 L628,713 C631,713 633,712 636,710 C634,707 635,704 635,700 Z M288,688 L288,480 L512,480 L512,688 Z M512,112 L512,291 L415,291 L415,112 Z M197,112 L390,112 L390,304 C390,311 396,317 402,317 L529,317 C536,317 542,311 542,304 L542,130 L610,208 L610,688 L540,688 L540,467 C540,460 534,454 528,454 L276,454 C269,454 263,460 263,467 L263,688 L197,688 Z"/>
+  <path fill-rule="evenodd" fill="#000000" d="M460,276 L481,276 C488,276 494,270 494,264 L494,140 C494,134 488,128 481,128 L460,128 C454,128 448,134 448,140 L448,264 C448,270 454,276 460,276 M474,152 L474,252 L469,252 L469,152 Z"/>
+</svg>

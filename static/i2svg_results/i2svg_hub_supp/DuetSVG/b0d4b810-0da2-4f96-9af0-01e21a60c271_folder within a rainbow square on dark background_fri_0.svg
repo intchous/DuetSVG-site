@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs>
+    <linearGradient id="linear0" x1="89" y1="259.4" x2="89" y2="140.5" gradientTransform="matrix(2 0 0 2 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#02adcf" stop-opacity="1"/>
+      <stop offset="1" stop-color="#e03e3e" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear1" x1="311" y1="259.4" x2="311" y2="140.5" gradientTransform="matrix(2 0 0 2 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ae45ff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f7dc3f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear2" x1="141.2" y1="89.9" x2="258.7" y2="89.9" gradientTransform="matrix(2 0 0 2 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e03e3e" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f7dc3f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear3" x1="141.3" y1="310.1" x2="258.8" y2="310.1" gradientTransform="matrix(2 0 0 2 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#02adcf" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ae45ff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear4" x1="200" y1="-320.2" x2="200" y2="-79.8" gradientTransform="matrix(2 0 0 -2 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#23252b" stop-opacity="1"/>
+      <stop offset="1" stop-color="#393b45" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" fill="#2c2c2c" d="M0,0 L800,0 L800,800 L0,800 L0,0 Z"/>
+  <path fill-rule="evenodd" fill="#f7dc3f" d="M653,153 C646,152 531,123 400,123 L400,400 L679,400 C679,262 654,160 653,153"/>
+  <path fill-rule="evenodd" fill="#e03e3e" d="M147,153 C154,152 269,123 400,123 L400,400 L121,400 C121,262 146,160 147,153"/>
+  <path fill-rule="evenodd" fill="#ae45ff" d="M653,647 C646,648 531,677 400,677 L400,400 L679,400 C679,538 654,640 653,647"/>
+  <path fill-rule="evenodd" fill="#02adcf" d="M147,647 C154,648 269,677 400,677 L400,400 L121,400 C121,538 146,640 147,647"/>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M236,281 L126,281 C118,360 118,440 126,519 L236,519 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear1)" d="M674,281 L564,281 L564,519 L674,519 C682,440 682,360 674,281"/>
+  <path fill-rule="evenodd" fill="url(#linear2)" d="M517,236 L517,130 C439,121 361,121 282,130 L282,236 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear3)" d="M283,564 L283,670 C361,679 439,679 518,670 L518,564 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear4)" d="M620,186 C614,185 514,160 400,160 C286,160 186,185 180,186 C180,192 157,280 157,400 C157,520 179,608 180,614 C186,615 286,640 400,640 C514,640 614,615 620,614 C620,608 643,520 643,400 C643,280 621,192 620,186"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M547,334 L293,334 C286,334 280,340 280,347 L280,514 C280,521 286,527 293,527 L547,527 C554,527 560,521 560,514 L560,347 C560,340 554,334 547,334 M262,347 C262,330 276,316 293,316 L399,316 C379,291 379,273 359,273 L257,273 C248,273 240,280 240,290 L240,500 C240,506 245,510 251,510 L262,510 Z"/>
+</svg>

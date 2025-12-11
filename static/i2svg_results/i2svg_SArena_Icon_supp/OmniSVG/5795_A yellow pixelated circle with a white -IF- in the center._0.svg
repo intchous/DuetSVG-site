@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M46,660 L46,140 L754,140 L754,660 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M46,235 L46,140 L754,140 L754,235 L46,235 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M494,260 L682,260 L682,189 L494,189 L494,376 L658,376 L658,447 L494,447 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M118,635 L118,189 L189,189 L189,635 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M306,46 L306,0 L494,0 L494,46 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M494,46 L494,92 L658,92 L658,46 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M658,92 L658,140 L705,140 L705,92 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M95,95 L142,95 L142,142 L95,142 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M142,46 L306,46 L306,92 L142,92 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M95,658 L142,658 L142,705 L95,705 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M494,658 L494,705 L142,705 L142,658 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M142,705 L494,705 L494,754 L142,754 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M142,705 L142,754 L306,754 L306,705 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M306,705 L494,705 L494,754 L306,754 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M306,705 L494,705 L494,800 L306,800 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M494,705 L658,705 L658,754 L494,754 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M658,705 L705,705 L705,754 L658,754 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M46,565 L46,235 L92,235 L92,565 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M46,565 L46,518 L92,518 L92,565 Z"/>
+    <path fill-rule="evenodd" fill="#ffcc42" d="M46,565 L46,518 L0,518 L0,565 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M708,565 L708,235 L754,235 L754,565 Z"/>
+  <path fill-rule="evenodd" fill="#ffcc42" d="M708,565 L708,518 L754,518 L754,565 Z"/>
+</svg>

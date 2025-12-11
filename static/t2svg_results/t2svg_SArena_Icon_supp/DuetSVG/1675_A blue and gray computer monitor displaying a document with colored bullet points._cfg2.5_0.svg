@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 800 800">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #d18aae;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #f9b938;
+      }
+
+      .cls-3 {
+        fill: #e6e7e8;
+      }
+
+      .cls-4 {
+        fill: #6fbaee;
+      }
+
+      .cls-5 {
+        fill: #6e89a3;
+      }
+
+      .cls-6 {
+        fill: #636c77;
+      }
+    </style>
+  </defs>
+  <g>
+    <g id="Layer_1">
+      <path class="cls-5" d="M262,566h276v105h-276v-105Z"/>
+      <path class="cls-5" d="M0,80h800v505H0V80Z"/>
+      <path class="cls-4" d="M114,0h572v423H114V0Z"/>
+      <path class="cls-6" d="M231,671h338v129H231v-129Z"/>
+      <path class="cls-3" d="M234,41h335v46H234v-46Z"/>
+      <path class="cls-6" d="M595,41h46v46h-46v-46Z"/>
+      <path class="cls-2" d="M179,41h12c10,0,17,10,17,17v12c0,10-7,17-17,17h-12c-10,0-17-9-17-17v-12c0-9,7-17,17-17Z"/>
+      <path class="cls-2" d="M179,118h12c10,0,17,9,17,16v13c0,9-7,17-17,17h-12c-10,0-17-9-17-17v-13c0-9,7-16,17-16Z"/>
+      <path class="cls-6" d="M595,118h46v46h-46v-46Z"/>
+      <path class="cls-6" d="M595,205h46v47h-46v-47Z"/>
+      <path class="cls-6" d="M595,289h46v47h-46v-47Z"/>
+      <path class="cls-1" d="M179,199h12c10,0,17,10,17,17v13c0,9-7,17-17,17h-12c-10,0-17-10-17-17v-13c0-9,7-17,17-17Z"/>
+      <path class="cls-3" d="M234,118h335v56H234v-56Z"/>
+      <path class="cls-2" d="M179,284h12c10,0,17,9,17,17v12c0,10-7,17-17,17h-12c-10,0-17-9-17-17v-12c0-10,7-17,17-17Z"/>
+      <path class="cls-3" d="M234,289h335v53H234v-53Z"/>
+      <path class="cls-3" d="M234,199h335v59H234v-59Z"/>
+      <path class="cls-1" d="M179,284h12c10,0,17,9,17,17v12c0,10-7,17-17,17h-12c-10,0-17-9-17-17v-12c0-10,7-17,17-17Z"/>
+      <path class="cls-3" d="M234,289h335v53H234v-53Z"/>
+      <path class="cls-3" d="M234,118h335v56H234v-56Z"/>
+      <path class="cls-6" d="M46,497h708v44H46v-44Z"/>
+      <path class="cls-3" d="M46,127h68v296h572V127h68v370H46V127Z"/>
+    </g>
+  </g>
+</svg>

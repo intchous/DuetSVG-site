@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance">
+  <meta name="keywords" content="SVG, Vector Graphics, Unified Multimodal Generation, Vision-Language Models">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance</title>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<!-- <nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+</nav> -->
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance</h1>
+          
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="">Peiying Zhang</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="http://nxzhao.com" target="_blank">Nanxuan Zhao</a><sup>2</sup>,</span>
+            <span class="author-block">
+              <a href="https://techmatt.github.io" target="_blank">Matthew Fisher</a><sup>2</sup>,</span>
+            <span class="author-block">
+              <a href="https://twizwei.github.io" target="_blank">Yiran Xu</a><sup>2</sup>,</span>
+            <span class="author-block">
+              <a href="https://scholars.cityu.edu.hk/en/persons/jingliao" target="_blank">Jing Liao</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://difanliu.github.io" target="_blank">Difan Liu</a><sup>2</sup></span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>City University of Hong Kong,</span>
+            <span class="author-block"><sup>2</sup>Adobe Research</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <span class="link-block">
+                <a href="" target="_blank" 
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+
+              <!-- Video Link. -->
+              <!-- <span class="link-block">
+                <a href=""
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span> -->
+
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href=""
+                   class="external-link button is-normal is-rounded is-dark" disabled>
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+
+              <!-- Dataset Link. -->
+              <!-- <span class="link-block">
+                <a href=""
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="far fa-images"></i>
+                  </span>
+                  <span>Data</span>
+                  </a>
+              </span> -->
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <!-- <video id="teaser" autoplay muted loop playsinline height="100%">
+        <source src="./static/videos/teaser.mp4"
+                type="video/mp4">
+      </video> -->
+      <img id="teaser" src="./static/images/teaser.png"
+      class="interpolation-image"
+      alt="Teaser image."/>
+
+      <h2 class="subtitle has-text-centered">
+        <span class="">
+        <b>We propose a unified multimodal model, DuetSVG, for SVG generation.</b>
+        DuetSVG acts as a versatile framework across text-to-SVG, image-to-SVG, and SVG editing tasks, demonstrating strong semantic alignment and high-quality SVG generation.
+      </h2>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+      <!-- <div class="column is-full-width"> -->
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Recent vision–language model (VLM)–based approaches have achieved impressive results on SVG generation.
+            However, because they generate only text and lack visual signals during decoding, they often struggle with complex semantics and fail to produce visually appealing or geometrically coherent SVGs.
+          </p>
+          <p>
+            We introduce DuetSVG, a unified multimodal model that jointly generates image tokens and corresponding SVG tokens in an end-to-end manner. DuetSVG is trained on both image and SVG datasets. At inference, we apply a novel test-time scaling strategy that leverages the model’s native visual predictions as guidance to improve SVG decoding quality.
+            Extensive experiments show that our method outperforms existing methods, producing visually faithful, semantically aligned, and syntactically clean SVGs across a wide range of applications.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+  </div>
+</section>
+
+
+<!-- Methods section -->
+<Section>
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Methods</h2>
+    
+    <div class="column is-full-width">
+      <div class="content has-text-justified">
+        <img src="static/images/pipeline.png" style="width: 50%; display: block; margin: 0 auto; margin-bottom: 10px;">
+        <p>
+          As a unified model, DuetSVG accepts multimodal inputs, including text prompts, SVG code and raster images.
+          We use Janus-Pro text tokenizer for text prompts.
+          For images, an Understanding (Und.) Encoder extracts semantic features, while a Generation (Gen.) Encoder converts images into discrete visual tokens.
+          Two MLP aligners project the encoder outputs into the same feature space as the text embeddings. 
+          A Generation (Gen.) head predicts image tokens, and a language modeling (LM) head predicts SVG tokens.
+          <br>
+          We begin with large-scale text-to-image (T2I) pretraining in <b>Stage 1</b>. 
+          The objective of this stage is to strengthen the model's capacity to produce visually appealing and clean images characterized by clear geometric primitives and flat colors.
+          <br>
+          In <b>Stage 2</b>, we perform SFT across multiple tasks including T2I, T2SVG, and I2SVG under a unified next-token prediction objective with cross-entropy loss over interleaved multimodal outputs.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</Section>
+<!-- Methods section -->
+
+
+<!-- Results -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered"> Results </h2>
+    
+    <!-- Text-to-SVG Generation -->
+    <div class="column is-full-width">
+
+      <div class="columns is-centered has-text-centered is-variable">
+        <div class="column is-full-width">
+          <h2 class="title is-4">Text-to-SVG Generation</h2>
+        </div>
+      </div>
+
+      <div class="columns is-centered has-text-centered is-variable">
+        <div class="column is-full-width">
+          <img src="static/images/t2svg_res1.png" class="shadow-style">
+          <div style="margin-top: 20px;"></div>
+          <a href="static/t2svg_comparison.html" class="button is-dark is-rounded">
+            <span class="icon">
+              <i class="fas fa-external-link-alt"></i> </span>
+            <span>More Text-to-SVG Results</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <!--/ Text-to-SVG Generation -->
+
+    <!-- Image-to-SVG Generation -->
+    <div class="column is-full-width">
+
+      <div class="columns is-centered has-text-centered is-variable">
+        <div class="column is-full-width">
+          <h2 class="title is-4">Image-to-SVG Generation</h2>
+        </div>
+      </div>
+
+      <div class="columns is-centered has-text-centered is-variable">
+        <div class="column is-full-width">
+          <img src="static/images/i2svg_res1.png" class="shadow-style">
+          <div style="margin-top: 20px;"></div>
+          <a href="static/i2svg_comparison.html" class="button is-dark is-rounded">
+            <span class="icon">
+              <i class="fas fa-external-link-alt"></i> </span>
+            <span>More Image-to-SVG Results</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <!--/ Image-to-SVG Generation -->
+
+    <!-- SVG Editing -->
+    <div class="column is-full-width">
+
+      <div class="columns is-centered has-text-centered is-variable">
+        <div class="column is-full-width">
+          <h2 class="title is-4">SVG Editing</h2>
+        </div>
+      </div>
+
+      <div class="columns is-centered has-text-centered is-variable">
+        <div class="column is-full-width">
+          <img src="static/images/svg_editing.png" class="shadow-style" style="width: 80%; display: block; margin: 0 auto;">
+        </div>
+      </div>
+
+    </div>
+    <!--/ SVG Editing -->
+
+  </div>
+</section>
+<!-- Results -->
+
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>
+
+    </code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link"
+         href="./static/videos/nerfies_paper.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/keunhong" class="external-link" disabled>
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+          <p>
+            This means you are free to borrow the <a
+              href="https://github.com/nerfies/nerfies.github.io">source code</a> of this website,
+            we just ask that you link back to this page in the footer.
+            Please remember to remove the analytics code included in the header of the website which
+            you do not want on your website.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="800pt" viewBox="0 0 800 800" version="1.1">
+  <defs>
+    <linearGradient id="linear0" x1="26.2" y1="219.9" x2="526.2" y2="219.9" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear1" x1="26.2" y1="219.9" x2="526.2" y2="219.9" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear2" x1="26.2" y1="300.4" x2="526.2" y2="300.4" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear3" x1="26.2" y1="299.5" x2="526.2" y2="299.5" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear4" x1="26.2" y1="129.3" x2="526.2" y2="129.3" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear5" x1="26.2" y1="129.3" x2="526.2" y2="129.3" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="linear6" x1="26.2" y1="129.3" x2="526.2" y2="129.3" gradientTransform="matrix(0 1.6 1.6 0 0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f719" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f8931f" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M307,634 L307,658 L494,658 L494,634 C494,582 452,540 400,540 C348,540 307,582 307,634"/>
+  <path fill-rule="evenodd" fill="url(#linear1)" d="M471,470 C471,510 439,540 400,540 C361,540 329,510 329,470 C329,431 361,400 400,400 C439,400 471,431 471,470"/>
+  <path fill-rule="evenodd" fill="url(#linear2)" d="M707,540 C668,540 636,508 636,470 C636,431 668,400 707,400 C746,400 777,431 777,470 C777,508 746,540 707,540"/>
+  <path fill-rule="evenodd" fill="url(#linear3)" d="M612,634 L612,658 L800,658 L800,634 C800,582 758,540 707,540 C655,540 612,582 612,634"/>
+  <path fill-rule="evenodd" fill="url(#linear4)" d="M0,634 L0,658 L188,658 L188,634 C188,582 145,540 94,540 C42,540 0,582 0,634"/>
+  <path fill-rule="evenodd" fill="url(#linear5)" d="M164,470 C164,508 133,540 94,540 C55,540 23,508 23,470 C23,431 55,400 94,400 C133,400 164,431 164,470"/>
+  <path fill-rule="evenodd" fill="url(#linear6)" d="M0,777 C0,790 11,800 23,800 L777,800 C789,800 800,790 800,777 L800,705 L0,705 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M330,308 L330,119 C330,100 351,89 366,100 L508,194 C514,198 517,205 517,212 C517,220 514,226 508,230 L366,325 C351,335 330,324 330,308 Z M377,163 L377,262 L452,212 L377,163 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M554,470 L517,470 C517,406 465,353 400,353 C346,353 301,391 289,436 L179,430 C171,408 157,389 138,376 C119,362 97,353 74,353 L74,353 L74,316 L74,316 C106,316 136,328 159,347 C183,366 200,392 207,422 L208,423 L209,423 L326,432 L327,429 C338,406 359,389 384,383 C409,377 435,384 455,400 C475,416 486,440 486,466 L486,470 L554,470 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M726,353 L726,353 C680,353 639,382 621,424 C611,445 608,467 611,489 C613,511 622,532 636,549 L637,550 L639,550 L756,542 L756,539 C762,526 766,512 767,498 C770,462 755,426 726,401 C714,390 698,380 682,374 C665,368 648,365 630,365 C605,365 582,371 562,384 C541,396 525,413 513,434 L512,436 L512,436 L524,468 C526,470 527,470 529,470 C536,470 541,467 546,461 C550,456 553,450 555,444 C564,426 578,412 595,404 C613,396 632,393 651,396 C669,399 687,408 700,421 C722,440 732,467 730,494 C729,503 727,511 724,519 L656,524 C648,512 644,499 642,485 C640,468 643,451 650,436 C662,407 692,386 726,386 C739,386 749,376 749,364 C749,358 747,353 742,349 C738,352 732,353 726,353 Z"/>
+    <path fill-rule="evenodd" fill="#ffffff" d="M400,588 C388,588 377,577 377,564 L377,540 C377,528 388,517 400,517 C413,517 424,528 424,540 L424,564 C424,577 413,588 400,588"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M707,588 C694,588 684,577 684,564 L684,540 C684,528 694,517 707,517 C720,517 730,528 730,540 L730,564 C730,577 720,588 707,588"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M94,588 C81,588 70,577 70,564 L70,540 C70,528 81,517 94,517 C106,517 117,528 117,540 L117,564 C117,577 106,588 94,588"/>
+  <path fill-rule="evenodd" fill="url(#linear0)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear1)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear2)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear3)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear4)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear5)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="url(#linear6)" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M354,330 C341,330 330,320 330,308 L330,119 C330,100 351,89 366,100 L508,194 C514,198 517,205 517,212 C517,220 514,226 508,230 L366,325 C363,328 358,330 354,330 M377,163 L377,262 L452,212 L377,163 Z"/>
+  <path fill-rule="evenodd" fill="#ffffff" d="M400,10 C388,10 377,20 377,33 L377,163 L452,212 L377,262 L377,308 C377,320 388,330 400,330 L588,330 C600,330 611,320 611,308 L611,33 C611,20 600,10 588,10 L400,10 Z"/>
+</svg>
